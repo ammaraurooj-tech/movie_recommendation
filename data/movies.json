@@ -1,0 +1,135 @@
+[
+  {
+    "id": 1,
+    "title": "Inception",
+    "genre": ["Sci-Fi", "Thriller", "Action"],
+    "rating": 8.8,
+    "year": 2010,
+    "description": "A skilled thief is given a chance at redemption if he can perform the impossible task of inception: planting an idea in someone's mind.",
+    "poster": "https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?w=400&h=600&fit=crop",
+    "director": "Christopher Nolan",
+    "duration": "148 min"
+  },
+  {
+    "id": 2,
+    "title": "The Dark Knight",
+    "genre": ["Action", "Crime", "Drama"],
+    "rating": 9.0,
+    "year": 2008,
+    "description": "Batman faces the Joker, a criminal mastermind who seeks to undermine Batman's influence and create chaos in Gotham City.",
+    "poster": "https://images.unsplash.com/photo-1534809027769-b00d750d6ebb?w=400&h=600&fit=crop",
+    "director": "Christopher Nolan",
+    "duration": "152 min"
+  },
+  {
+    "id": 3,
+    "title": "Pulp Fiction",
+    "genre": ["Crime", "Drama"],
+    "rating": 8.9,
+    "year": 1994,
+    "description": "The lives of two mob hitmen, a boxer, a gangster and his wife, and a pair of diner bandits intertwine in four tales of violence and redemption.",
+    "poster": "https://images.unsplash.com/photo-1536440136628-849c177e76a1?w=400&h=600&fit=crop",
+    "director": "Quentin Tarantino",
+    "duration": "154 min"
+  },
+  {
+    "id": 4,
+    "title": "The Matrix",
+    "genre": ["Action", "Sci-Fi"],
+    "rating": 8.7,
+    "year": 1999,
+    "description": "A computer hacker learns about the true nature of reality and his role in the war against its controllers.",
+    "poster": "https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?w=400&h=600&fit=crop",
+    "director": "The Wachowskis",
+    "duration": "136 min"
+  },
+  {
+    "id": 5,
+    "title": "Interstellar",
+    "genre": ["Adventure", "Drama", "Sci-Fi"],
+    "rating": 8.6,
+    "year": 2014,
+    "description": "A team of explorers travel through a wormhole in space in an attempt to ensure humanity's survival.",
+    "poster": "https://images.unsplash.com/photo-1534809027769-b00d750d6ebb?w=400&h=600&fit=crop",
+    "director": "Christopher Nolan",
+    "duration": "169 min"
+  },
+  {
+    "id": 6,
+    "title": "Fight Club",
+    "genre": ["Drama"],
+    "rating": 8.8,
+    "year": 1999,
+    "description": "An insomniac office worker and a devil-may-care soapmaker form an underground fight club that evolves into something much bigger.",
+    "poster": "https://images.unsplash.com/photo-1536440136628-849c177e76a1?w=400&h=600&fit=crop",
+    "director": "David Fincher",
+    "duration": "139 min"
+  },
+  {
+    "id": 7,
+    "title": "Forrest Gump",
+    "genre": ["Drama", "Romance"],
+    "rating": 8.8,
+    "year": 1994,
+    "description": "The presidencies of Kennedy and Johnson, the Vietnam War, the Watergate scandal and other historical events unfold from the perspective of an Alabama man with an IQ of 75.",
+    "poster": "https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?w=400&h=600&fit=crop",
+    "director": "Robert Zemeckis",
+    "duration": "142 min"
+  },
+  {
+    "id": 8,
+    "title": "The Shawshank Redemption",
+    "genre": ["Drama"],
+    "rating": 9.3,
+    "year": 1994,
+    "description": "Two imprisoned men bond over a number of years, finding solace and eventual redemption through acts of common decency.",
+    "poster": "https://images.unsplash.com/photo-1534809027769-b00d750d6ebb?w=400&h=600&fit=crop",
+    "director": "Frank Darabont",
+    "duration": "142 min"
+  },
+  {
+    "id": 9,
+    "title": "The Godfather",
+    "genre": ["Crime", "Drama"],
+    "rating": 9.2,
+    "year": 1972,
+    "description": "The aging patriarch of an organized crime dynasty transfers control of his clandestine empire to his reluctant son.",
+    "poster": "https://images.unsplash.com/photo-1536440136628-849c177e76a1?w=400&h=600&fit=crop",
+    "director": "Francis Ford Coppola",
+    "duration": "175 min"
+  },
+  {
+    "id": 10,
+    "title": "Parasite",
+    "genre": ["Comedy", "Drama", "Thriller"],
+    "rating": 8.5,
+    "year": 2019,
+    "description": "Greed and class discrimination threaten the newly formed symbiotic relationship between the wealthy Park family and the destitute Kim clan.",
+    "poster": "https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?w=400&h=600&fit=crop",
+    "director": "Bong Joon-ho",
+    "duration": "132 min"
+  },
+  {
+    "id": 11,
+    "title": "Dune",
+    "genre": ["Action", "Adventure", "Drama"],
+    "rating": 8.0,
+    "year": 2021,
+    "description": "Feature adaptation of Frank Herbert's science fiction novel about the son of a noble family entrusted with the protection of the most valuable asset and most vital element in the galaxy.",
+    "poster": "https://images.unsplash.com/photo-1534809027769-b00d750d6ebb?w=400&h=600&fit=crop",
+    "director": "Denis Villeneuve",
+    "duration": "155 min"
+  },
+  {
+    "id": 12,
+    "title": "Blade Runner 2049",
+    "genre": ["Action", "Drama", "Mystery"],
+    "rating": 8.0,
+    "year": 2017,
+    "description": "Young Blade Runner K's discovery of a long-buried secret leads him to track down former Blade Runner Rick Deckard, who's been missing for thirty years.",
+    "poster": "https://images.unsplash.com/photo-1536440136628-849c177e76a1?w=400&h=600&fit=crop",
+    "director": "Denis Villeneuve",
+    "duration": "164 min"
+  }
+]
+
